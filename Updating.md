@@ -1,0 +1,5 @@
+Browser Lockdown has been created with the ability to update when wanted. If there is a new update available, Browser Lockdown will create a prompt on the previews page to update Browser Lockdown. It should be noted that updating Browser Lockdown is equivalent to going through the installation process again, save for the setup portion, since Browser Lockdown should keep all of its data files from before the update.
+
+Once the update has been started it can be stopped by closing the installer and relaunching Browser Lockdown, at which point it should have not updated yet (Note that it is not recommended to stop the installer when it is actively installing to the computer as this could result in files being corrupted).
+
+After Browser Lockdown is updated, it should be all good to use, and you can check if the files are still intact by opening Browser Lockdown, and ensuring the main menu's channel list is still there.
