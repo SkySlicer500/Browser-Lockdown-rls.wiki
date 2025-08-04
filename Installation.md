@@ -1,0 +1,29 @@
+Installing Browser Lockdown has been made as simple a process as possible.
+
+First, navigate to the release section of the GitHub page and locate the version you wish to download (upon installation Browser Lockdown will allow you to update to the latest version whenever you want).
+
+Download the source code zip folder, this will provide you all of the files in the necessary directories in order to install Browser Lockdown.
+
+Once you have downloaded the zip folder, extract the folder to wherever you would like (you can delete the extracted folder and zip folder once Browser Lockdown is installed).
+
+Open the folder and run setup.exe, this will open the Browser Lockdown installer. You can install Browser Lockdown to wherever you would like, however the default path is recommended for best performance (installing to a location that has too many restrictions may result in Browser Lockdown being unable to access its critical files).
+
+After you have chosen where to install Browser Lockdown too, finish the installation process with the Browser Lockdown installer. A shortcut should appear on your desktop.
+
+In order to setup Browser Lockdown for use you should first setup the secure password. Click on the "P" button in the top right corner of the window to access the preview menu. The "p" button will prompt you to put in the password, the default password for a fresh install is "1234". As such, it is recommended that there is an admin password on the computer with Browser Lockdown in order to prevent Browser Lockdown from being uninstalled and then reinstalled, which will cause the password to be reset to the default (Note that updating does not result in the password or any other data files being reset, this only applies if Browser Lockdown was uninstalled before being reinstalled).
+
+Press on the "S" button that has appeared in the bottom right corner in order to bring up the Change Password menu. As the name implies, the Change Password Menu will allow you to change the secure password from "1234" to whatever you want (You can change the password as many times as you want while you have this menu open in order to ensure that you entered the password correctly if that is a concern, but once you leave the previews page you will have to put the password back in in order to change it again).
+
+After you have changed the password, you can press the "P" button again. This will bring you back to the main page that was loaded on startup. On this page is where all of the channels that you have allowed will show up and be able to be accessed from. Currently there should be nothing on this page.
+
+In order to allow a channel in Browser Lockdown, you can utilize the search bar in order to paste in a link to a channel you want to allow. This will take Browser Lockdown to that channel page, and it will immediately block the page since it is not on the whitelist. Once Browser Lockdown has blocked the page and determined that it is not on the blacklist, it will prompt the user to request the channel if they want (Note that the user of Browser Lockdown will likely have little idea of what the channel or video they clicked on was). In order to add the channel to the whitelist press the "REQUEST" button. After this Browser Lockdown will return you to the main page.
+
+Notice that nothing has changed on this page, this is because requesting channels alone does not give the user access to that channel. We now have to go back to the previews page. Click the "p" button and enter your password in order to reenter this page. Note the number in the bottom right, this is the number of unique channels that have been requested by the user. In order to view these channels, you simply need to press the "V" button. This will allow you to view the channel's content in its fullest so that you can make a proper judgement on whether the user of Browser Lockdown should be allowed to view the channel (Do note that the search bar will not work for this page as it is uniquely designed for previewing requested channels).
+
+Once you have determined whether the channel should be allowed to be viewed, press either the "A" button for Accept or the "D" button for deny. Any accepted channels will be put on the whitelist, and any denied channels will be put on the blacklist. Once a channel is on the whitelist, the user will be able to see that it is there simply by looking at the main menu, an orange button will have appeared that links directly to the channel's page. If a channel is blacklisted however, the channel will no longer be able to be requested so that a judgement is only needed to be made once per channel.
+
+As a side note, the "H" button in the bottom right on the previews page allowed you to view all of the history of the user of Browser Lockdown that was blocked. Whitelisted content is excluded from this list in order to bring attention to any history that may be more concerning. Remember that no blocked content has actually been viewed by the user.
+
+Once you have added all of the channels that you intend the user of Browser Lockdown to use to the whitelist, simply make sure you have exited the previews window by pressing the "P" button again, and now Browser Lockdown will do all of the content monitoring for you to make sure the user only views channels that you have allowed them to see, and gives the user the ability to ask for new channels to add out of what they may have come into contact with (There is no implementation to prevent the user from seeing thumbnails presented to them by YouTube on the side of the content they are currently watching, and channels may recommend other channels to the user).
+
+Now Browser Lockdown is ready to be used.
