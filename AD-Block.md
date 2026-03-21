@@ -1,0 +1,1 @@
+Ad block is available to download within Browser Lockdown. Ad block does not come pre installed with Browser Lockdown, but it has features in place in order to easily install and update as well as manage versions of Ad block. Browser Lockdown currently only supports and installs UBlock Origin.
